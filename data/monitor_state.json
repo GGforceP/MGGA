@@ -1,9 +1,9 @@
 {
-  "last_scan_date": "2026-12-22",
-  "last_published_at": "2026-12-22 11:07:29 UTC+8",
-  "new_leads": 130,
+  "last_scan_date": "2026-12-23",
+  "last_published_at": "2026-12-23 09:59:26 UTC+8",
+  "new_leads": 85,
   "total_leads": 1500,
-  "queries_executed": 36,
-  "failed_queries": 7,
+  "queries_executed": 18,
+  "failed_queries": 0,
   "note": "RSS-only multilingual signals, unverified; editorial listings unchanged."
 }
